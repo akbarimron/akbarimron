@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" fill="none">
+  <rect width="1200" height="236" rx="4" fill="#121315"/>
+  <rect x="0.5" y="0.5" width="1199" height="235" rx="3.5" stroke="#282B30"/>
+
+  <!-- Hairline vertical split: Main Identity (left) | Spec Index (right) -->
+  <line x1="852" y1="0" x2="852" y2="236" stroke="#282B30"/>
+  <!-- Hairline horizontal footer inside left pane -->
+  <line x1="0" y1="184" x2="852" y2="184" stroke="#282B30"/>
+
+  <!-- Left Pane: Editorial Typography -->
+  <rect x="44" y="40" width="6" height="6" fill="#FF4800"/>
+  <text x="60" y="47" fill="#7E848D" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">MUHAMAD AKBAR IMRON · @AKBARIMRON</text>
+
+  <text x="44" y="102" fill="#E4E5E7" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Software, Game &amp; Embedded Engineer</text>
+  <text x="44" y="136" fill="#A1A7B0" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Computer Science Education @ Universitas Pendidikan Indonesia (UPI)</text>
+  <text x="44" y="160" fill="#7E848D" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Building full-stack web platforms, 2D/3D engines, ESP32 hardware &amp; MCP-driven workflows.</text>
+
+  <!-- Left Footer Spec Strip (4 clean segments separated by hairlines) -->
+  <g font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" fill="#A1A7B0">
+    <text x="44" y="214">01  WEB &amp; MOBILE</text>
+    <line x1="232" y1="184" x2="232" y2="236" stroke="#282B30"/>
+    <text x="256" y="214">02  UNITY 6 &amp; GODOT 4</text>
+    <line x1="468" y1="184" x2="468" y2="236" stroke="#282B30"/>
+    <text x="492" y="214">03  ESP32 &amp; LORA IOT</text>
+    <line x1="686" y1="184" x2="686" y2="236" stroke="#282B30"/>
+    <text x="710" y="214">04  MCP &amp; AI</text>
+  </g>
+
+  <!-- Right Pane: Minimalist Hardware-Spec Index -->
+  <rect x="852" y="0" width="348" height="236" fill="#1A1C1F" fill-opacity="0.45"/>
+  <line x1="852" y1="58" x2="1200" y2="58" stroke="#282B30"/>
+  <line x1="852" y1="118" x2="1200" y2="118" stroke="#282B30"/>
+  <line x1="852" y1="177" x2="1200" y2="177" stroke="#282B30"/>
+
+  <g font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace">
+    <text x="878" y="26" fill="#7E848D" font-size="10.5">REPOSITORIES</text>
+    <text x="878" y="45" fill="#E4E5E7" font-size="15" font-weight="700">38</text>
+    <text x="908" y="45" fill="#7E848D" font-size="12">(20 public · 18 private)</text>
+
+    <text x="878" y="84" fill="#7E848D" font-size="10.5">CONTRIBUTIONS (12M)</text>
+    <text x="878" y="104" fill="#E4E5E7" font-size="15" font-weight="700">788</text>
+    <text x="920" y="104" fill="#7E848D" font-size="12">commits &amp; builds</text>
+
+    <text x="878" y="144" fill="#7E848D" font-size="10.5">PRODUCTION RELEASES</text>
+    <text x="878" y="164" fill="#E4E5E7" font-size="15" font-weight="700">6 Live</text>
+    <text x="945" y="164" fill="#7E848D" font-size="12">Vercel · itch.io</text>
+
+    <text x="878" y="203" fill="#7E848D" font-size="10.5">BASE</text>
+    <text x="878" y="222" fill="#E4E5E7" font-size="13.5" font-weight="600">Bandung, Indonesia</text>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" fill="none">
+  <rect width="1200" height="326" rx="4" fill="#121315"/>
+  <rect x="0.5" y="0.5" width="1199" height="325" rx="3.5" stroke="#282B30"/>
+
+  <!-- Top Core Orchestrator Node -->
+  <rect x="264" y="24" width="672" height="62" rx="3" fill="#1A1C1F" stroke="#282B30"/>
+  <rect x="282" y="40" width="8" height="8" fill="#FF4800"/>
+  <text x="300" y="48" fill="#E4E5E7" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">MCP &amp; Agentic Orchestration Core</text>
+  <text x="300" y="70" fill="#7E848D" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5">Antigravity · Claude Code · Superpowers TDD · Graphify KG · Chrome DevTools MCP</text>
+
+  <!-- Vertical drop from Core to Orthogonal Bus -->
+  <line x1="600" y1="86" x2="600" y2="106" stroke="#FF4800" stroke-width="1.4"/>
+  <line x1="168" y1="106" x2="1032" y2="106" stroke="#363B42" stroke-width="1.2"/>
+  <line x1="168" y1="106" x2="168" y2="132" stroke="#363B42" stroke-width="1.2"/>
+  <rect x="165" y="129" width="6" height="6" fill="#E4E5E7"/>
+  <line x1="456" y1="106" x2="456" y2="132" stroke="#363B42" stroke-width="1.2"/>
+  <rect x="453" y="129" width="6" height="6" fill="#E4E5E7"/>
+  <line x1="744" y1="106" x2="744" y2="132" stroke="#363B42" stroke-width="1.2"/>
+  <rect x="741" y="129" width="6" height="6" fill="#E4E5E7"/>
+  <line x1="1032" y1="106" x2="1032" y2="132" stroke="#363B42" stroke-width="1.2"/>
+  <rect x="1029" y="129" width="6" height="6" fill="#E4E5E7"/>
+
+  <!-- 4 Execution Modules -->
+  <rect x="36" y="132" width="264" height="170" rx="3" fill="#1A1C1F" stroke="#282B30"/>
+  <line x1="36" y1="158" x2="300" y2="158" stroke="#282B30"/>
+  <text x="52" y="149" fill="#E4E5E7" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700">01 / WEB, UI &amp; MOTION</text>
+  <text x="52" y="178" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">React 19 · Next.js · TypeScript</text>
+  <text x="52" y="199" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Three.js / R3F · Tailwind v4</text>
+  <text x="52" y="220" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">figma MCP · ui-ux-pro-max</text>
+  <text x="52" y="241" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">gemini-frontend-design</text>
+  <text x="52" y="262" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">nano-banana-parallax (4K)</text>
+  <text x="52" y="283" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">HyperFrames · Remotion</text>
+  <rect x="324" y="132" width="264" height="170" rx="3" fill="#1A1C1F" stroke="#282B30"/>
+  <line x1="324" y1="158" x2="588" y2="158" stroke="#282B30"/>
+  <text x="340" y="149" fill="#E4E5E7" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700">02 / GAME &amp; 3D ENGINES</text>
+  <text x="340" y="178" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Godot 4.7 · GDScript 2.0</text>
+  <text x="340" y="199" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Unity 6 URP · C# · ShaderLab</text>
+  <text x="340" y="220" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">godot-ai MCP · unity MCP</text>
+  <text x="340" y="241" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">blender MCP · Roblox MCP</text>
+  <text x="340" y="262" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">GLSL / HLSL Custom Shaders</text>
+  <text x="340" y="283" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Physics, Audio &amp; VFX Systems</text>
+  <rect x="612" y="132" width="264" height="170" rx="3" fill="#1A1C1F" stroke="#282B30"/>
+  <line x1="612" y1="158" x2="876" y2="158" stroke="#282B30"/>
+  <text x="628" y="149" fill="#E4E5E7" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700">03 / IOT, CAD &amp; PRINT</text>
+  <text x="628" y="178" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">ESP32-S3 / C3 · Arduino C++</text>
+  <text x="628" y="199" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">LoRa SX1278 · ESP-NOW · MQTT</text>
+  <text x="628" y="220" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">6/9-DOF IMU · PPG · NPK</text>
+  <text x="628" y="241" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">sculta MCP (Pure-Rust CAD)</text>
+  <text x="628" y="262" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">bambu MCP (3D Print / AMS)</text>
+  <text x="628" y="283" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Custom PCB &amp; SolidCraft CAD</text>
+  <rect x="900" y="132" width="264" height="170" rx="3" fill="#1A1C1F" stroke="#282B30"/>
+  <line x1="900" y1="158" x2="1164" y2="158" stroke="#282B30"/>
+  <text x="916" y="149" fill="#E4E5E7" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11" font-weight="700">04 / AI, RE &amp; INFRA</text>
+  <text x="916" y="178" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Gemini API / Live / Edge CV</text>
+  <text x="916" y="199" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">rea (Reverse Engineer Any)</text>
+  <text x="916" y="220" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">deep-research · Graphify KG</text>
+  <text x="916" y="241" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Firebase · Supabase · Postgres</text>
+  <text x="916" y="262" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Proxmox VE · Docker · n8n</text>
+  <text x="916" y="283" fill="#A1A7B0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.2">Laravel · PHP · FastAPI</text>
+</svg>

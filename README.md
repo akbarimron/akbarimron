@@ -1,6 +1,6 @@
 <div align="center">
 
-  <a href="https://portofolio-zeta-taupe-27.vercel.app">
+  <a href="https://hibareit.my.id">
     <img src="./assets/header-chassis.svg" width="100%" alt="Muhamad Akbar Imron — Software, Game & Embedded Engineer" />
   </a>
 
@@ -34,7 +34,7 @@
 
 | Project | Stack | Summary | Links |
 |---|---|---|---|
-| **3D Developer Portfolio** | `React 19` · `Vite` · `Tailwind v4` · `Three.js` | Personal showcase with interactive WebGL/R3F scenes and custom motion | [Live](https://portofolio-zeta-taupe-27.vercel.app) · [Code](https://github.com/akbarimron/Portofolio) |
+| **3D Developer Portfolio** | `React 19` · `Vite` · `Tailwind v4` · `Three.js` | Personal showcase with interactive WebGL/R3F scenes and custom motion | [Live](https://hibareit.my.id) · [Code](https://github.com/akbarimron/Portofolio) |
 | **PenaGuru Dashboard** | `React Native` · `TypeScript` · `PLpgSQL` | Teacher management app for SMA/SMK journaling and grading (UPI IK300) | [Live](https://penaguru-dashboard-app-rho.vercel.app) · [Code](https://github.com/akbarimron/Penaguru-dashboard-app) |
 | **Multiplayer EduGame** | `JavaScript` · `Socket.IO` · `Supabase` | Real-time classroom Data Structures battle game with mobile controller | [Live](https://multiplayeredugame.vercel.app) · [Code](https://github.com/akbarimron/RealTIme_MultiplayerEDUGAME) |
 | **CitySync AI Companion** | `Laravel` · `JavaScript` · `Python` | AI public-service & tourism platform (Microsoft Elevate AI Challenge 2026) | [Code](https://github.com/akbarimron/CitySync-AI-Companion) |
